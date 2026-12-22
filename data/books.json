@@ -227,7 +227,7 @@
         "review_date": "2026-10-27",
         "proposer": "Arne",
         "ratings": {
-            "Thomas": null,
+            "Thomas": 5,
             "Joost": 11,
             "Arne": 9
         },
