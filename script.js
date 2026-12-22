@@ -105,13 +105,13 @@ function renderBook(book, club, rs, gradingPopup, averageGradePopup, averageGrad
 
 
 	// Right margin book cover 
-	if (book.meta.cover_url) {
+	if (book.meta.cover_path || book.meta.cover_url) {
 
 		const cover_img = document.createElement("span");
 		cover_img.className = "marginnote";
 
 		const img = document.createElement("img");
-		img.src = book.meta.cover_url;
+		img.src = book.meta.cover_path || book.meta.cover_url;
 		img.alt = book.meta.title;
 
 		cover_img.appendChild(img);
@@ -383,7 +383,7 @@ function hasRatings(book, rs) {
 
 function hasReviews(book) {
 	const reviews = book.reviews
-	
+
 	if (!reviews || Object.keys(reviews).length === 0) {
 		console.warn(`No reviews found (${book.meta.title}).`)
 		return false; // no reviews, return null		

@@ -243,6 +243,11 @@ img {
     max-width: 100%;
 }
 
+.marginnote img {
+    width: 180px;
+    height: auto;
+}
+
 .sidenote,
 .marginnote {
     float: right;
